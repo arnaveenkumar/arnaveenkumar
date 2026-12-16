@@ -5,7 +5,7 @@
 
 ### 🚀 About Me
 
-Software engineer with 2+ years of experience designing and deploying scalable, event-driven backend systems using Python (Flask, FastAPI), Kafka, and Kubernetes on Azure. Proven ability to build and maintain RESTful APIs, with exposure to cloud-native tools. Experience with containerization (Docker) and orchestration (Kubernetes), and CI/CD workflows. Comfortable collaborating in cross-functional teams including UI/UX designers, and product managers.
+Software engineer with 3 years of experience designing and deploying scalable, event-driven backend systems using Python (Flask, FastAPI), Kafka, and Kubernetes on Azure. Proven ability to build and maintain RESTful APIs, with exposure to cloud-native tools. Experience with containerization (Docker) and orchestration (Kubernetes), and CI/CD workflows. Comfortable collaborating in cross-functional teams including UI/UX designers, and product managers.
 
 I’ve taken ownership of gathering functional requirements, design, development, testing, release, and launch. My work emphasizes clear planning, cross-functional teamwork, and a strong focus on quality and compliance.
 
